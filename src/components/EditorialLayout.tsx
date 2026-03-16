@@ -10,8 +10,8 @@ export function EditorialLayout({ children }: PropsWithChildren) {
       <div className="mx-auto min-h-screen max-w-7xl px-4 py-6 sm:px-6 sm:py-8 md:px-10 lg:px-12 lg:py-12">
         <div className="grid gap-5 lg:grid-cols-12 lg:gap-8">
           <aside className="border-b border-ink/15 pb-4 font-body text-[0.7rem] uppercase tracking-[0.32em] text-ink/60 lg:col-span-2 lg:border-b-0 lg:border-r lg:pb-0 lg:pr-6">
-            <p className="mb-2">Editorial Resume</p>
-            <p>Structured from PDF</p>
+            <p className="mb-2">Systems Analyst Portfolio</p>
+            <p>Profile, education, and experience</p>
           </aside>
           <section className="lg:col-span-10">{children}</section>
         </div>
