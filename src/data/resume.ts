@@ -22,6 +22,14 @@ export interface ResumeHero {
   highlights: ResumeHighlight[];
 }
 
+export interface ResumeEducationEntry {
+  school: string;
+  department: string;
+  degree: string;
+  start: string;
+  end: string;
+}
+
 export interface ResumeMetadata {
   sourceFile: string;
   extractionMethod: string;
@@ -32,13 +40,15 @@ export interface ResumeData {
   metadata: ResumeMetadata;
   profile: ResumeProfile;
   hero: ResumeHero;
+  education: ResumeEducationEntry[];
 }
 
 export const resumeData: ResumeData = {
   metadata: {
     sourceFile: "resume.pdf",
     extractionMethod: "使用 macOS PDFKit 離線讀取 PDF 文字層後，人工整理為 TypeScript 資料檔",
-    verificationStatus: "已根據 `resume.pdf` 首頁與工作經歷頁面整理 Hero 所需欄位",
+    verificationStatus:
+      "已根據 `resume.pdf` 首頁、學歷頁與工作經歷頁面整理 Hero 與 Education 所需欄位",
   },
   profile: {
     name: "鄭希寓",
@@ -81,4 +91,20 @@ export const resumeData: ResumeData = {
       },
     ],
   },
+  education: [
+    {
+      school: "私立淡江大學",
+      department: "資訊管理所",
+      degree: "碩士",
+      start: "2012/9",
+      end: "2015/1",
+    },
+    {
+      school: "私立淡江大學",
+      department: "資訊管理系",
+      degree: "學士",
+      start: "2008/9",
+      end: "2012/6",
+    },
+  ],
 };
