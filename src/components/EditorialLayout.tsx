@@ -2,7 +2,10 @@ import type { PropsWithChildren } from "react";
 
 export function EditorialLayout({ children }: PropsWithChildren) {
   return (
-    <main className="relative overflow-hidden bg-grain text-ink">
+    <main
+      aria-label="鄭希寓履歷首頁"
+      className="relative overflow-hidden bg-grain text-ink"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-[linear-gradient(90deg,transparent,rgba(141,62,31,0.15),transparent)]"
@@ -13,7 +16,9 @@ export function EditorialLayout({ children }: PropsWithChildren) {
             <p className="mb-2">Systems Analyst Portfolio</p>
             <p>Profile, education, and experience</p>
           </aside>
-          <section className="lg:col-span-10">{children}</section>
+          <section aria-label="鄭希寓履歷內容" className="lg:col-span-10">
+            {children}
+          </section>
         </div>
       </div>
     </main>
