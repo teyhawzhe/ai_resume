@@ -252,7 +252,7 @@ const workExperience: ResumeWorkEntry[] = [
 ];
 
 const seo: ResumeSeo = {
-  siteUrl: "https://lovius.github.io/ai_resume/",
+  siteUrl: "https://teyhawzhe.github.io/ai_resume/",
   title: `${profile.name} | ${profile.title}`,
   description: `${profile.name}，${profile.title}。${hero.summary}`,
   keywords: [

@@ -4,6 +4,15 @@ import react from "@vitejs/plugin-react";
 import { resumeData } from "./src/data/resume";
 import { buildSeoArtifacts } from "./src/seo";
 
+function resolveBasePath(siteUrl: string) {
+  const pathname = new URL(siteUrl).pathname;
+  if (!pathname || pathname === "/") {
+    return "/";
+  }
+
+  return pathname.slice(-1) === "/" ? pathname : `${pathname}/`;
+}
+
 function resumeSeoPlugin(): Plugin {
   const seo = buildSeoArtifacts(resumeData);
 
@@ -120,5 +129,6 @@ function resumeSeoPlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: resolveBasePath(resumeData.seo.siteUrl),
   plugins: [react(), resumeSeoPlugin()],
 });
